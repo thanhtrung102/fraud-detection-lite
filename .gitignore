@@ -1,0 +1,20 @@
+# Data files
+data/*.csv
+data/*.zip
+
+# Models
+results/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
